@@ -1,0 +1,2 @@
+/** Awards feature module */
+export {};

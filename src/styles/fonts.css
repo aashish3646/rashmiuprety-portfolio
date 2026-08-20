@@ -1,0 +1,68 @@
+/* ============================================================
+   FONTS — Rashmi Uprety Portfolio
+   Using Google Fonts CDN (loaded in index.html)
+   Self-hosted fallback declarations for local development
+   ============================================================ */
+
+/*
+  Cormorant Garamond — Elegant serif for headings
+  Inter              — Modern sans-serif for body text
+
+  Both are loaded via Google Fonts CDN in index.html.
+  Place self-hosted .woff2 files in src/assets/fonts/
+  and uncomment the @font-face blocks below when migrating
+  to self-hosted for production performance optimization.
+*/
+
+/* --- Cormorant Garamond (self-hosted, commented for reference) ---
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('@assets/fonts/CormorantGaramond-Light.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('@assets/fonts/CormorantGaramond-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('@assets/fonts/CormorantGaramond-Italic.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('@assets/fonts/CormorantGaramond-SemiBold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('@assets/fonts/CormorantGaramond-Bold.woff2') format('woff2');
+}
+*/
+
+/* --- Inter (self-hosted, commented for reference) ---
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+  src: url('@assets/fonts/Inter-Variable.woff2') format('woff2 supports variations'),
+       url('@assets/fonts/Inter-Variable.woff2') format('woff2');
+}
+*/

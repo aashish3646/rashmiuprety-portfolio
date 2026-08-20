@@ -1,0 +1,2 @@
+/** Contact feature module */
+export {};

@@ -1,0 +1,2 @@
+/** Gallery feature module */
+export {};

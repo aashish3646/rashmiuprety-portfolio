@@ -1,0 +1,7 @@
+dist
+node_modules
+.husky
+coverage
+*.min.js
+*.min.css
+public
